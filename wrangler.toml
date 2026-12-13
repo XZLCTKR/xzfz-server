@@ -1,0 +1,14 @@
+﻿# Cloudflare Workers 自动构建配置（Workers Builds / wrangler deploy 都读这个）
+name = "xzltkr-game"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# 房间表放在 Durable Object 里
+[[durable_objects.bindings]]
+name = "HUB"
+class_name = "Hub"
+
+# 免费计划用 SQLite 后端的 Durable Object；这一行会「创建」Hub 这个类
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Hub"]
