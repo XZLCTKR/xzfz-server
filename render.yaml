@@ -1,0 +1,10 @@
+﻿# Render 部署配置（放到仓库根目录即可一键部署）
+services:
+  - type: web
+    name: xzfz-room-server
+    runtime: node
+    plan: free
+    buildCommand: npm install --no-audit --no-fund
+    startCommand: node server.js
+    healthCheckPath: /
+    autoDeploy: true

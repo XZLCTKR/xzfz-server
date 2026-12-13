@@ -1,0 +1,13 @@
+﻿{
+  "name": "xzfz-room-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "守护村庄 · 联机房间服务器（零依赖，1 房主 + 3 队友）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
